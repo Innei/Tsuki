@@ -197,11 +197,8 @@ export class PrettyLogger {
         segments.push(`[${formatNamespace(this.namespace)}]`);
       }
 
-      const contextSegments = this.collectContextSegments();
-      if (contextSegments.length > 0) {
-        for (const segment of contextSegments) {
-          segments.push(`[${formatNamespace(segment)}]`);
-        }
+      for (const segment of this.collectContextSegments()) {
+        segments.push(`[${formatNamespace(segment)}]`);
       }
 
       method.call(this.writer, segments.join(' '), ...args);
