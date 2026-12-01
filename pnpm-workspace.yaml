@@ -14,3 +14,6 @@ allowBuilds:
 onlyBuiltDependencies:
   - 'esbuild'
   - 'simple-git-hooks'
+minimumReleaseAgeExclude:
+  - '@lobehub/oxlint-config@4.0.0'
+  - '@lobehub/prettier-config@4.0.0'
