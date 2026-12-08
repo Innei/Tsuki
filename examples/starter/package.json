@@ -15,14 +15,14 @@
     "typecheck": "tsrs --noEmit"
   },
   "dependencies": {
-    "@hono/node-server": "^2.1.8",
+    "@hono/node-server": "^2.1.11",
     "@tsuki-hono/common": "workspace:*",
     "@tsuki-hono/core": "workspace:*",
     "@tsuki-hono/event-emitter": "workspace:*",
     "@tsuki-hono/openapi": "workspace:*",
     "drizzle-orm": "^0.45.4",
-    "hono": "4.13.18",
-    "ioredis": "6.0.0",
+    "hono": "5.0.0",
+    "ioredis": "6.1.1",
     "pg": "^8.23.1",
     "picocolors": "1.1.1",
     "reflect-metadata": "0.2.2",
@@ -30,16 +30,16 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "@types/pg": "8.23.1",
     "drizzle-kit": "^0.31.11",
     "nodemon": "3.1.14",
-    "tsrs": "0.25.0-ts7.1.0-beta",
-    "vite": "^8.3.8",
+    "tsrs": "7.1.0-rc.1",
+    "vite": "^8.4.1",
     "vite-node": "^6.0.0",
-    "vitest": "5.1.0"
+    "vitest": "5.1.2"
   },
   "engines": {
-    "node": "^20.19.0 || >=22.12.0"
+    "node": ">=22.12.0"
   }
 }

@@ -32,10 +32,10 @@
     "tsyringe": "4.10.0"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
-    "hono": "4.13.18",
-    "ioredis": "6.0.0",
-    "vitest": "5.1.0"
+    "@types/node": "^26.6.11",
+    "hono": "5.0.0",
+    "ioredis": "6.1.1",
+    "vitest": "5.1.2"
   },
   "peerDependencies": {
     "ioredis": ">=5.8.0"

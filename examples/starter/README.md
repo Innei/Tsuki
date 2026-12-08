@@ -21,7 +21,7 @@ Plus production-shaped scaffolding:
 
 ## Quickstart
 
-Development and builds require Node.js `^20.19.0 || >=22.12.0`. The starter uses
+Development and builds require Node.js `>=22.12.0`. The starter uses
 `@hono/node-server` 2.1.5 or later.
 
 ```bash
