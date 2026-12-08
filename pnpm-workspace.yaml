@@ -6,7 +6,8 @@ packages:
 ignoreWorkspaceCycles: true
 overrides:
   '@esbuild-kit/core-utils@3.3.2>esbuild': '0.28.2'
-  'giget@1.2.5>tar': '7.5.23'
+  'changelogithub>changelogen': '0.6.2'
+  'nodemon>minimatch': '11.0.11'
 allowBuilds:
   esbuild: true
   simple-git-hooks: true
@@ -16,3 +17,4 @@ onlyBuiltDependencies:
   - 'simple-git-hooks'
 minimumReleaseAgeExclude:
   - hono@5.0.0
+  - minimatch@11.0.11
