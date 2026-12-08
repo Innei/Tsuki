@@ -134,3 +134,30 @@ server shutdown assertions passed. Reproduce with:
 ```sh
 pnpm bench --output results/response-fix.json
 ```
+
+## Hono 5
+
+Hono 4.13.24 and Hono 5.0.0 were measured consecutively on 2026-12-08 (UTC+8) with
+the same runner and six-round configuration, before the package version bump.
+Only the `hono` version differs between the two runs; both use `@hono/node-server`
+2.1.11. Environment: Apple M4 Max, arm64, 16 CPU cores, Node 26.12.1, Darwin 27.2.0.
+Builds, tests, and profiling were idle during measurement.
+
+| Hono    | Route     | Hono req/s | Tsuki req/s | Throughput drop | Hono p50 / p95 | Tsuki p50 / p95 |
+| ------- | --------- | ---------: | ----------: | --------------: | -------------: | --------------: |
+| 4.13.24 | GET JSON  |     59,029 |      58,806 |            0.4% | 0.51 / 0.83 ms |  0.51 / 0.94 ms |
+| 4.13.24 | POST JSON |     55,185 |      55,466 |           -0.5% | 0.53 / 1.03 ms |  0.52 / 1.00 ms |
+| 5.0.0   | GET JSON  |     58,640 |      58,849 |           -0.4% | 0.52 / 0.84 ms |  0.51 / 0.95 ms |
+| 5.0.0   | POST JSON |     55,374 |      55,327 |            0.1% | 0.53 / 1.03 ms |  0.52 / 1.00 ms |
+
+Between the two Hono versions, throughput changed by less than 1% on both routes
+for both implementations; treat this as local measurement noise. Whole-HTTP runs
+include the adapter and client, so they do not isolate Hono 5's internal changes.
+
+Raw measurements: [hono-4.13.24.json](results/hono-4.13.24.json) and
+[hono-5.0.0.json](results/hono-5.0.0.json). All response and server shutdown
+assertions passed. Reproduce with:
+
+```sh
+pnpm bench --output results/hono-5.0.0.json
+```

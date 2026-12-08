@@ -1,0 +1,295 @@
+{
+  "environment": {
+    "architecture": "arm64",
+    "cpu": "Apple M4 Max",
+    "cpuCount": 16,
+    "freeMemoryBytes": 17927208960,
+    "hono": "4.13.24",
+    "node": "v26.12.1",
+    "nodeServer": "2.1.11",
+    "os": "darwin 27.2.0",
+    "totalMemoryBytes": 137438953472,
+    "tsuki": "0.0.13"
+  },
+  "measuredAt": "2026-12-08T07:08:42.039Z",
+  "runs": [
+    {
+      "implementation": "hono",
+      "method": "GET",
+      "round": 1,
+      "completed": 180075,
+      "elapsedSeconds": 3.000422208,
+      "p50Ms": 0.5082499999998618,
+      "p95Ms": 0.7380829999999605,
+      "requestsPerSecond": 60016.553510325175
+    },
+    {
+      "implementation": "hono",
+      "method": "POST",
+      "round": 1,
+      "completed": 167045,
+      "elapsedSeconds": 3.0003613330000007,
+      "p50Ms": 0.5319159999999101,
+      "p95Ms": 1.0253750000001673,
+      "requestsPerSecond": 55674.9609331137
+    },
+    {
+      "implementation": "tsuki",
+      "method": "GET",
+      "round": 1,
+      "completed": 177834,
+      "elapsedSeconds": 3.0003704580000012,
+      "p50Ms": 0.5088749999995343,
+      "p95Ms": 0.9172079999989364,
+      "requestsPerSecond": 59270.68090069827
+    },
+    {
+      "implementation": "tsuki",
+      "method": "POST",
+      "round": 1,
+      "completed": 168550,
+      "elapsedSeconds": 3.000363374999999,
+      "p50Ms": 0.521999999999025,
+      "p95Ms": 1.005542000000787,
+      "requestsPerSecond": 56176.528951264125
+    },
+    {
+      "implementation": "tsuki",
+      "method": "POST",
+      "round": 2,
+      "completed": 169920,
+      "elapsedSeconds": 3.0003705000000007,
+      "p50Ms": 0.5192909999968833,
+      "p95Ms": 1.0016669999968144,
+      "requestsPerSecond": 56633.005823780746
+    },
+    {
+      "implementation": "tsuki",
+      "method": "GET",
+      "round": 2,
+      "completed": 180294,
+      "elapsedSeconds": 3.0003464170000007,
+      "p50Ms": 0.5033750000002328,
+      "p95Ms": 0.9127920000028098,
+      "requestsPerSecond": 60091.0611449571
+    },
+    {
+      "implementation": "hono",
+      "method": "POST",
+      "round": 2,
+      "completed": 167404,
+      "elapsedSeconds": 3.0004952919999996,
+      "p50Ms": 0.5318330000009155,
+      "p95Ms": 1.017959000000701,
+      "requestsPerSecond": 55792.12220273666
+    },
+    {
+      "implementation": "hono",
+      "method": "GET",
+      "round": 2,
+      "completed": 180404,
+      "elapsedSeconds": 3.000393708,
+      "p50Ms": 0.5080000000016298,
+      "p95Ms": 0.7482080000008864,
+      "requestsPerSecond": 60126.775869108715
+    },
+    {
+      "implementation": "hono",
+      "method": "GET",
+      "round": 3,
+      "completed": 178063,
+      "elapsedSeconds": 3.0003371249999984,
+      "p50Ms": 0.5142500000001746,
+      "p95Ms": 0.7767089999979362,
+      "requestsPerSecond": 59347.66413957568
+    },
+    {
+      "implementation": "hono",
+      "method": "POST",
+      "round": 3,
+      "completed": 169895,
+      "elapsedSeconds": 3.0004369579999985,
+      "p50Ms": 0.5248330000031274,
+      "p95Ms": 1.0036660000041593,
+      "requestsPerSecond": 56623.419314647734
+    },
+    {
+      "implementation": "tsuki",
+      "method": "GET",
+      "round": 3,
+      "completed": 179171,
+      "elapsedSeconds": 3.0003310409999977,
+      "p50Ms": 0.5037079999965499,
+      "p95Ms": 0.9159169999984442,
+      "requestsPerSecond": 59717.07706636367
+    },
+    {
+      "implementation": "tsuki",
+      "method": "POST",
+      "round": 3,
+      "completed": 166166,
+      "elapsedSeconds": 3.0003915829999968,
+      "p50Ms": 0.5233340000049793,
+      "p95Ms": 1.0166249999965657,
+      "requestsPerSecond": 55381.43785680663
+    },
+    {
+      "implementation": "tsuki",
+      "method": "POST",
+      "round": 4,
+      "completed": 164082,
+      "elapsedSeconds": 3.000403667000006,
+      "p50Ms": 0.5232500000056461,
+      "p95Ms": 1.0173329999961425,
+      "requestsPerSecond": 54686.64160248131
+    },
+    {
+      "implementation": "tsuki",
+      "method": "GET",
+      "round": 4,
+      "completed": 169470,
+      "elapsedSeconds": 3.0003797080000005,
+      "p50Ms": 0.5237079999933485,
+      "p95Ms": 0.993040999994264,
+      "requestsPerSecond": 56482.85100320375
+    },
+    {
+      "implementation": "hono",
+      "method": "POST",
+      "round": 4,
+      "completed": 161455,
+      "elapsedSeconds": 3.0004160829999966,
+      "p50Ms": 0.5388750000056461,
+      "p95Ms": 1.0467919999937294,
+      "requestsPerSecond": 53810.87007058287
+    },
+    {
+      "implementation": "hono",
+      "method": "GET",
+      "round": 4,
+      "completed": 172356,
+      "elapsedSeconds": 3.0003955829999978,
+      "p50Ms": 0.521958999997878,
+      "p95Ms": 0.9164579999996931,
+      "requestsPerSecond": 57444.425320632836
+    },
+    {
+      "implementation": "hono",
+      "method": "GET",
+      "round": 5,
+      "completed": 172108,
+      "elapsedSeconds": 3.000347874999992,
+      "p50Ms": 0.5255830000096466,
+      "p95Ms": 0.8798749999987194,
+      "requestsPerSecond": 57362.68165237355
+    },
+    {
+      "implementation": "hono",
+      "method": "POST",
+      "round": 5,
+      "completed": 161163,
+      "elapsedSeconds": 3.0003592079999946,
+      "p50Ms": 0.540833000006387,
+      "p95Ms": 1.0438339999964228,
+      "requestsPerSecond": 53714.56843243427
+    },
+    {
+      "implementation": "tsuki",
+      "method": "GET",
+      "round": 5,
+      "completed": 175042,
+      "elapsedSeconds": 3.000352332999988,
+      "p50Ms": 0.5113750000018626,
+      "p95Ms": 0.9596659999951953,
+      "requestsPerSecond": 58340.48157436872
+    },
+    {
+      "implementation": "tsuki",
+      "method": "POST",
+      "round": 5,
+      "completed": 166674,
+      "elapsedSeconds": 3.000398042000001,
+      "p50Ms": 0.5194590000028256,
+      "p95Ms": 0.9981249999982538,
+      "requestsPerSecond": 55550.629505443445
+    },
+    {
+      "implementation": "tsuki",
+      "method": "POST",
+      "round": 6,
+      "completed": 165385,
+      "elapsedSeconds": 3.000379792000007,
+      "p50Ms": 0.5209159999940312,
+      "p95Ms": 1.0004170000029262,
+      "requestsPerSecond": 55121.3551167657
+    },
+    {
+      "implementation": "tsuki",
+      "method": "GET",
+      "round": 6,
+      "completed": 173662,
+      "elapsedSeconds": 3.0003750419999995,
+      "p50Ms": 0.5156669999996666,
+      "p95Ms": 0.9616249999962747,
+      "requestsPerSecond": 57880.09751082313
+    },
+    {
+      "implementation": "hono",
+      "method": "POST",
+      "round": 6,
+      "completed": 164104,
+      "elapsedSeconds": 3.000390292000011,
+      "p50Ms": 0.5343340000108583,
+      "p95Ms": 1.0357920000096783,
+      "requestsPerSecond": 54694.21776145361
+    },
+    {
+      "implementation": "hono",
+      "method": "GET",
+      "round": 6,
+      "completed": 176155,
+      "elapsedSeconds": 3.0003606660000077,
+      "p50Ms": 0.5125830000033602,
+      "p95Ms": 0.8958750000019791,
+      "requestsPerSecond": 58711.27494643657
+    }
+  ],
+  "settings": {
+    "concurrency": 32,
+    "duration": 3,
+    "rounds": 6,
+    "warmup": 1
+  },
+  "summary": [
+    {
+      "method": "GET",
+      "hono": {
+        "requestsPerSecond": 59029.469543006126,
+        "p50Ms": 0.5134165000017674,
+        "p95Ms": 0.8282919999983278
+      },
+      "tsuki": {
+        "requestsPerSecond": 58805.58123753349,
+        "p50Ms": 0.5101250000006985,
+        "p95Ms": 0.9384369999970659
+      },
+      "throughputDropPercent": 0.37928225885465183,
+      "p50IncreasePercent": -0.6410974327972663
+    },
+    {
+      "method": "POST",
+      "hono": {
+        "requestsPerSecond": 55184.58934728366,
+        "p50Ms": 0.5331250000053842,
+        "p95Ms": 1.0305835000049228
+      },
+      "tsuki": {
+        "requestsPerSecond": 55466.03368112504,
+        "p50Ms": 0.5214579999965281,
+        "p95Ms": 1.0036044999988007
+      },
+      "throughputDropPercent": -0.5100053061375842,
+      "p50IncreasePercent": -2.188417352166616
+    }
+  ]
+}
