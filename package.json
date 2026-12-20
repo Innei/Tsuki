@@ -12,7 +12,7 @@
     "publish:npm": "pnpm -r publish --access public --no-git-checks",
     "release": "bumpp -r --all",
     "test": "pnpm -r run test",
-    "typecheck": "pnpm -r exec tsrs --noEmit"
+    "typecheck": "pnpm -r exec tsrs --fast --noEmit"
   },
   "simple-git-hooks": {
     "pre-commit": "pnpm lint-staged"
@@ -34,7 +34,7 @@
     "prettier-plugin-sort-json": "^4.3.0",
     "simple-git-hooks": "^2.14.0",
     "tsdown": "^0.23.8",
-    "tsrs": "7.1.0-rc.1"
+    "tsrs": "7.1.0"
   },
   "packageManager": "pnpm@12.26.0"
 }
